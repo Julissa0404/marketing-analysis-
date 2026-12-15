@@ -1,0 +1,37 @@
+# Marketing Analytics Portfolio Project
+
+## Overview
+This project demonstrates a complete marketing analytics workflow using SQL, Python, and data visualization. It includes **data cleaning, sentiment analysis, and reporting** based on a business case scenario.
+
+## Files
+| `cleaned_data.csv` | The dataset used for analysis, cleaned and ready for Python processing. |
+| `sql_mktproject.sql` | SQL script containing queries for customer, product, and engagement data extraction and cleaning. |
+| `sentiment_analysis.py` | Python script performing sentiment analysis on customer reviews, calculating scores, categories, and buckets. |
+| `Marketing Analytics Business Case_JS.pdf` | The original business case document outlining the marketing scenario and objectives. |
+| `Data Presentation_JS.pdf` | Presentation slides summarizing key insights from the project. |
+| `README.md` | This file, describing the project and how the files are organized. |
+
+## Workflow
+
+1. **Data Extraction & Cleaning**  
+   - SQL queries extract customer, product, engagement, and review data.  
+   - Data is cleaned, deduplicated, and standardized for analysis.
+
+2. **Sentiment Analysis**  
+   - Python script uses NLTK's VADER to analyze customer review text.  
+   - Sentiment scores, categories, and buckets are calculated.
+
+3. **Insights & Presentation**  
+   - Key findings are summarized in `Data Presentation_JS.pdf`.  
+   - The business case objectives are addressed using actionable insights.
+
+## Tools & Technologies
+- **SQL Server**: Data extraction and cleaning  
+- **Python**: Pandas, NLTK (VADER), data manipulation  
+- **PowerPoint / PDF**: Data presentation  
+
+## How to Run
+1. Ensure `cleaned_data.csv` is in the same folder as `sentiment_analysis.py`.  
+2. Run the Python script in VS Code or Jupyter Notebook:  
+```bash
+python sentiment_analysis.py
